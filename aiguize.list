@@ -1,0 +1,52 @@
+DOMAIN-SUFFIX,kaochangsub.org,Proxy
+DOMAIN-SUFFIX,kaochang.click,Proxy
+DOMAIN-SUFFIX,githubusercontent.com,AI Services
+# Google Gemini 核心及底层 API 泛匹配规则
+DOMAIN-SUFFIX,gemini.google.com,AI Services
+DOMAIN-SUFFIX,bard.google.com,AI Services
+DOMAIN-SUFFIX,ai.google.dev,AI Services
+DOMAIN-SUFFIX,deepmind.google,AI Services
+DOMAIN-SUFFIX,deepmind.com,AI Services
+DOMAIN-KEYWORD,gemini,AI Services
+
+# 覆盖所有 Google API 鉴权与动态请求（保底通畅）
+DOMAIN-SUFFIX,googleapis.com,AI Services
+DOMAIN-SUFFIX,gvt1.com,AI Services
+
+
+DOMAIN-SUFFIX,cloudflare.com,chatgpt
+DOMAIN-KEYWORD,openai,chatgpt
+DOMAIN-KEYWORD,chatgpt,chatgpt
+USER-AGENT,"ChatGPT*",chatgpt
+DOMAIN-SUFFIX,openai.com,chatgpt
+DOMAIN-SUFFIX,chatgpt.com,chatgpt
+DOMAIN-SUFFIX,oaistatic.com,chatgpt
+DOMAIN-SUFFIX,oaiusercontent.com,chatgpt
+DOMAIN-SUFFIX,auth0.com,chatgpt
+DOMAIN-SUFFIX,revenuecat.com,chatgpt
+DOMAIN-SUFFIX,sentry.io,chatgpt
+
+
+
+
+DOMAIN-SUFFIX,languo.ai,Proxy
+
+
+DOMAIN-SUFFIX,chinatai.com,Proxy
+DOMAIN,v5-reading-video.fqnovelvod.com,REJECT
+DOMAIN,v5-se-ucl-daily-reading-video.fqnovelvod.com,REJECT
+DOMAIN,p3-reading-sign.fqnovelpic.com,REJECT
+DOMAIN,mon11-misc-lq.fqnovel.com,REJECT
+DOMAIN-SUFFIX,snssdk.com,REJECT
+DOMAIN-SUFFIX,douyinpic.com,REJECT
+DOMAIN-SUFFIX,douyinvod.com,REJECT
+DOMAIN-SUFFIX,byteimg.com,REJECT
+DOMAIN-SUFFIX,toutiaoimg.cn,REJECT
+DOMAIN-KEYWORD,fplay,REJECT
+DOMAIN,*.yymh.la,Proxy
+DOMAIN,*.yymh.la,Proxy
+DOMAIN,www.yymh.la,Proxy
+DOMAIN,ebook.longmabook.com,Proxy
+DOMAIN,boxjs.com,Proxy
+DOMAIN,boxjs.net,Proxy
+DOMAIN,cron.ciding.cc,Proxy
